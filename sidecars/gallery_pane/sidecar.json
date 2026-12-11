@@ -1,0 +1,21 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "on-failure",
+  "display_name": "二游立绘搜寻",
+  "description": "在原神、星穹铁道、绝区零、鸣潮、战双、明日方舟、碧蓝航线、NIKKE 等游戏中检索角色立绘、皮肤与头像，网格预览并一键下载原图。",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "二游立绘搜寻",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "二游立绘搜寻"
+      }
+    ]
+  }
+}

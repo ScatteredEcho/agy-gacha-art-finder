@@ -1,0 +1,15 @@
+{
+  "name": "gacha-art-finder",
+  "displayName": "二游立绘搜寻 · Gacha Art Finder",
+  "description": "在原神、星穹铁道、绝区零、鸣潮、战双、明日方舟、碧蓝航线、NIKKE 等二游中检索角色立绘、皮肤与头像，侧边栏网格预览并一键下载原图到 D:\\保存游戏\\ai\\二游立绘。",
+  "version": "1.0.0",
+  "logo": "assets/logo.jpg",
+  "author": {
+    "name": "Ported from dsh-gacha-art-finder (MIT)"
+  },
+  "suggestedPrompts": [
+    "打开二游立绘搜寻侧边栏面板",
+    "帮我搜一下鸣潮长离的立绘并下载原图",
+    "列出二游立绘搜寻支持哪些游戏"
+  ]
+}
